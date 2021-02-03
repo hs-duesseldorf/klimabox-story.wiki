@@ -1,4 +1,4 @@
-# Chart
+# Chart Component
 Um Daten für den Verbrauch verschiedener Lebensmittel, Güter oder Tätigkeiten darzustellen, können Balkendiagramme in den Kapiteln der Story verwendet werden. Die **Chart-Component** stellt die Informationen über mehrere Balkendiagramme dar, welche über ein Auswahl-Element zu einem bestimmten Thema gewechselt werden können.
 
 ![chart-example](https://user-images.githubusercontent.com/39056343/106734722-a135c700-6613-11eb-8a86-7bbb74484025.PNG)
