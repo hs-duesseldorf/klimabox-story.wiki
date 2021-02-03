@@ -21,7 +21,7 @@ Mit diesen Informationen können dann über die `addConsumption(topic, amount, u
 ## Beispiel
 
 Der Aufbau von zwei Verschiedenen Charts mit jeweils drei Balken zum Thema CO2-Ausstoß und Wasserverbrauch von Lebensmitteln(Fleisch, Eier, Soja) kann wie folgt in der Komponente erfolgen, welche die Chart verwendet:
-``` 
+```typescript 
 export class ParentComponent implements OnInit{
   charts: Chart[] = [];
 
