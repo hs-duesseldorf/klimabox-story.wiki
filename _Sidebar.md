@@ -12,3 +12,4 @@
 ## Design
 
 * [Bildassets erstellen](https://github.com/hs-duesseldorf/klimabox-story/wiki/Bildassets-erstellen)
+* [Typografie](https://github.com/hs-duesseldorf/klimabox-story/wiki/Typografie)
