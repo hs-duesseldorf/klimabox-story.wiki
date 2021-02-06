@@ -63,10 +63,13 @@ Werden Bilder aus vorhergehenden Kapiteln "recycelt", werden diese nicht erneut 
 ***
 
 # Komponententabelle
+_In Bearbeitung._
 
 Komponente | Name | Auflösung Crop | Auflösung Export | Transparenz | Dateigröße (ideal) | Dateigröße (max.) | Besonderheiten
 :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-:
-Vollbild-Hintergrund | * | 1920 x 1080 | 960 x 540 | nein |  |  | 
+Auswahlmöglichkeit | table | * | 50% von Crop | ja | 5 KB | 20 KB | Bild kann Schrift enthalten, Schriftart folgt
+Interview-Portrait | testimonial |  |  | nein |  |  | 
 Statistik-Balken | stats | 1020 x 80 | 510 x 40 | nein | < 2 KB | 5 KB | Bild darf nicht zu hell sein, weiße Schrift davor!
+Vollbild-Hintergrund | * | 1920 x 1080 | 960 x 540 | nein | 25 KB | 60 KB | 
 
-_*_ = kann verschiedene Funktionen erfüllen
+_*_ = kann verschiedene Werte annehmen
