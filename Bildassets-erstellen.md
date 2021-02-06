@@ -5,10 +5,10 @@ Für den Export der Bildassets wird zwingend Adobe Photoshop (Ps) benötigt. Die
 Bei der Auswahl der Bilder gilt es, wie üblich auf die richtigen Lizenzen zur freien Verwendung zu achten und Bildquellen für eine eventuelle Namensnennung zu dokumentieren. Gute lizenzfreie Stockfoto-Portale sind beispielsweise [Unsplash](https://www.unsplash.com) oder [Pexels](https://www.pexels.com). Vor der Bildrecherche ist es sinnvoll, die entsprechenden Anforderungen aus der unten stehenden Tabelle im Blick zu behalten.
 
 # Fotos zuschneiden
-_folgt_
+_folgt_ Zuschneiden auf Crop-Auflösung (Tabelle unten) oder auf die Pixelmaße, die in Adobe Xd gelayoutet wurden.
 
 # Fotos richtig exportieren
-_folgt_
+_folgt_ PNG 8-bit, ca. 2- bis 10-farbig, Auflösung 50%, Dateigröße und Transparenz beachten
 
 # Dateinamen
 **Benennungsschema:** ordnername_komponente_name, z. B. kapitel1_stats_eier
