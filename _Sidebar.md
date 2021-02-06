@@ -12,4 +12,5 @@
 
 * [Home (Design)](https://github.com/hs-duesseldorf/klimabox-story/wiki/Home-(Design))
 * [Bildassets erstellen](https://github.com/hs-duesseldorf/klimabox-story/wiki/Bildassets-erstellen)
-* [Typografie](https://github.com/hs-duesseldorf/klimabox-story/wiki/Typografie)
+* [_Sound_](https://github.com/hs-duesseldorf/klimabox-story/wiki/Sound)
+* [_Typografie_](https://github.com/hs-duesseldorf/klimabox-story/wiki/Typografie)
