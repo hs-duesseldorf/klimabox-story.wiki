@@ -1,0 +1,1 @@
+_Hier folgen Infos zu den verwendeten Schriftarten/-größen/-schnitten/-farben._
