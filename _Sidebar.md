@@ -1,6 +1,6 @@
 # Inhalt
 
-[Home](https://github.com/hs-duesseldorf/klimabox-story/wiki)
+* [Home](https://github.com/hs-duesseldorf/klimabox-story/wiki)
 
 ## Entwicklung
 
