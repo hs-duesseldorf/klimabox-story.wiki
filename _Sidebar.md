@@ -1,9 +1,8 @@
 # Inhalt
 
-* [Home](https://github.com/hs-duesseldorf/klimabox-story/wiki)
-
 ## Entwicklung
 
+* [Home (Entwicklung)](https://github.com/hs-duesseldorf/klimabox-story/wiki)
 * [Article](https://github.com/hs-duesseldorf/klimabox-story/wiki/Article)
 * [Chart](https://github.com/hs-duesseldorf/klimabox-story/wiki/Chart)
 * [Navigation](https://github.com/hs-duesseldorf/klimabox-story/wiki/Navigation)
@@ -11,5 +10,6 @@
 
 ## Design
 
+* [Home (Design)](https://github.com/hs-duesseldorf/klimabox-story/wiki/Home-(Design))
 * [Bildassets erstellen](https://github.com/hs-duesseldorf/klimabox-story/wiki/Bildassets-erstellen)
 * [Typografie](https://github.com/hs-duesseldorf/klimabox-story/wiki/Typografie)
