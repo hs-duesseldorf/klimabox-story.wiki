@@ -41,3 +41,6 @@ In der `.html` wird an entsprechender Stelle die Komponente eingefügt.
 ```
 
 ## Hinweise
+
+Aktuell ist die Komponente nur für Desktop-Auflösungen ausgelegt.
+Um sie auch für Mobilgeräte responsive zu gestalten, müsste man zusätzlich eine x- & y-Position für mobile-devices an die Komponente übergeben und prüfen um welche Auflösung es sich handelt. Eventuell muss an dieser Stelle das Design noch auf kleinere Bildschirme angepasst werden.
