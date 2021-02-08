@@ -30,6 +30,8 @@ gsap.to() dient zum Aufruf einer neuen GreenSock funktion, in der zu diesen Para
 Der erste Wert ist das Objekt, welches animiert werden soll. Nach dem Komma kommt der Scrolltrigger.
 Wie genau dieser Funktioniert findet ihr hier: [ScrollTrigger Dokumentation](https://greensock.com/docs/v3/Plugins/ScrollTrigger)
 
+mit trigger: ist das Element gemeint, dass zum Starten und Enden der Animation beobachtet werden soll. 
+
 Wissenswert ist, dass man für den Start- und Endwert auch feste Pixeleinheiten schreiben kann. Dadurch können fixe Start- und Endpunkte genutzt werden.
 
 Als nächste Elemente kommen die Pararmeter, die das Objekt verändern.
