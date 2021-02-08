@@ -14,7 +14,8 @@ Damit man den ScrollTrigger nutzen kann, muss man in der Funktion ngOnInit() das
 ***
 
 ## Benutzung
-`gsap.to(clue, {
+```typescript
+gsap.to(clue, {
         scrollTrigger: {
           trigger: hl,
           start: "1200px",
@@ -23,7 +24,8 @@ Damit man den ScrollTrigger nutzen kann, muss man in der Funktion ngOnInit() das
           //markers: true
         },
         opacity: 0
-      });`
+      });
+```
 
 gsap.to() dient zum Aufruf einer neuen GreenSock funktion, in der zu diesen Parametern animiert wird. Es gibt auch noch .from. Hier wird von den Parametern zu den Objektangaben animiert.
 
