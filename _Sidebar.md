@@ -7,6 +7,7 @@
 * [Chart](https://github.com/hs-duesseldorf/klimabox-story/wiki/Chart)
 * [Navigation](https://github.com/hs-duesseldorf/klimabox-story/wiki/Navigation)
 * [Persönliche Frage](https://github.com/hs-duesseldorf/klimabox-story/wiki/Pers%C3%B6nliche-Frage)
+* [Intro](https://github.com/hs-duesseldorf/klimabox-story/wiki/Intro)
 
 ## Design
 
