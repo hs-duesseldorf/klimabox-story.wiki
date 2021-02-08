@@ -2,7 +2,7 @@
 
 Die Navigationsleiste dient dazu jederzeit zwischen der Story und dem Archiv zu wechseln oder Informationen über die Betreiber/innen zu erhalten.
 Sie ist am oberen Bildschirmrand fixiert, damit sie auch während des Scrollens immer erreichbar bleibt.
-Außerdem hat sie einen transparenten Hintergrund, womit sie sich nahtlos in das Design einfügt.
+Außerdem hat sie einen dunklen, leicht-transparenten Hintergrund, womit sie sich nahtlos in das Design einfügt und die Schrift auf jedem Hintergrund lesbar ist.
 
 ## Verwendung
 
