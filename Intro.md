@@ -6,10 +6,14 @@
 `import ScrollTrigger from 'gsap/ScrollTrigger';` wird benötigt, damit der ScrollTrigger geladen wird
 ***
 ## Initialisierung
-Damit man den ScrollTrigger nutzen kann, muss man in der Funktion ngOnInit() das Registrieren des Scrolltriggers aufrufen `ngOnInit(): void { 
+Damit man den ScrollTrigger nutzen kann, muss man in der Funktion `ngOnInit()` das Registrieren des Scrolltriggers aufrufen 
+```typescript
+ngOnInit(): void { 
    gsap.registerPlugin(ScrollTrigger);
    this.scroll();
-  }` in der Funktion this.scroll(); kommt die logik rein
+}
+```
+In die Funktion `this.scroll();` kommt die logik rein
 
 ***
 
@@ -24,10 +28,10 @@ gsap.to(clue, {
           //markers: true
         },
         opacity: 0
-      });
+});
 ```
 
-gsap.to() dient zum Aufruf einer neuen GreenSock funktion, in der zu diesen Parametern animiert wird. Es gibt auch noch .from. Hier wird von den Parametern zu den Objektangaben animiert.
+`gsap.to()` dient zum Aufruf einer neuen GreenSock funktion, in der zu diesen Parametern animiert wird. Es gibt auch noch .from. Hier wird von den Parametern zu den Objektangaben animiert.
 
 Der erste Wert ist das Objekt, welches animiert werden soll. Nach dem Komma kommt der Scrolltrigger.
 Wie genau dieser Funktioniert findet ihr hier: [ScrollTrigger Dokumentation](https://greensock.com/docs/v3/Plugins/ScrollTrigger)
