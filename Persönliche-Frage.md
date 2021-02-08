@@ -9,6 +9,7 @@ Die Komponente besteht aus folgenden austauschbaren Bestandteilen:
 * Einer Fragestellung `questionTitle: string`
 * Einem Hintergrundbild `backgroundImagePath: string`
 * Einem Array an Antwortmöglichkeiten `choices: []`
+* Einem Link zum Überspringen der Frage, der zur nächsten Komponente führt `link: string`
 
 Die Antwortmöglichkeiten bestehen wiederum aus
 * Einem Hintergrundbild `imagePath`
@@ -24,7 +25,7 @@ Beispiel:
 ```typescript
 question: PersonalQuestion[] = [];
 ngOnInit(): void {
-    let personalQuestionFood = PersonalQuestion.createWith('Was isst du gerne?', 'assets/images/personalization-question/kapitel1_table_background.png' );
+    let personalQuestionFood = PersonalQuestion.createWith('Was isst du gerne?', 'assets/images/personalization-question/kapitel1_table_background.png', '#' );
     personalQuestionFood.addChoice('assets/images/personalization-question/fleisch.png', '#', '-5', '6');
     personalQuestionFood.addChoice('assets/images/personalization-question/kaese.png', '#', '25', '5');
     personalQuestionFood.addChoice('assets/images/personalization-question/avocado.png', '#', '5', '28');
