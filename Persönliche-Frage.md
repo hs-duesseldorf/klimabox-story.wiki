@@ -5,14 +5,33 @@ Der Klick auf eine Antwortmöglichkeit führt zu einer anderen Komponente mit In
 
 ## Aufbau
 
-Die Komponente besteht aus einem `questionText: String`, welcher den Text der Frage und einem `answers: Array`, welches die Antwortmöglichkeiten darstellt.
+Die Komponente besteht aus folgenden austauschbaren Bestandteilen:
+* Einer Fragestellung `questionTitle: string`
+* Einem Hintergrundbild `backgroundImagePath: string`
+* Einem Array an Antwortmöglichkeiten `choices: []`
 
 Die Antwortmöglichkeiten bestehen wiederum aus
-* `answerText` - Antworttext
-* `imagePath` - Pfad zum Bild der Antwort
-* `articleUrl` - Url zur aufzurufenden Komponente
-* `cssClass` - CSS-Klasse zur Positionierung des Bildes
+* Einem Hintergrundbild `imagePath`
+* Einem link zur Komponente mit dem passenden Inhalt `link`
+* Einer x-Achsen Position des Antwortbuttons `posX`
+* Einer y-Achsen Position des Antwortbuttons `posY`
 
 ## Verwendung
+
+Um die Komponente wiederzuverwenden können die oben genannten Variablen an die Komponente übergeben werden.
+Beispiel:
+
+```typescript
+question: PersonalQuestion[] = [];
+ngOnInit(): void {
+    let personalQuestionFood = PersonalQuestion.createWith('Was isst du gerne?', 'assets/images/personalization-question/kapitel1_table_background.png' );
+    personalQuestionFood.addChoice('assets/images/personalization-question/fleisch.png', '#', '-5', '6');
+    personalQuestionFood.addChoice('assets/images/personalization-question/kaese.png', '#', '25', '5');
+    personalQuestionFood.addChoice('assets/images/personalization-question/avocado.png', '#', '5', '28');
+    personalQuestionFood.addChoice('assets/images/personalization-question/eier.png', '#', '25', '36');
+
+    this.question.push(personalQuestionFood);
+}
+```
 
 ## Hinweise
