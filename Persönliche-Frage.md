@@ -18,7 +18,7 @@ Die Antwortmöglichkeiten bestehen wiederum aus
 
 ## Verwendung
 
-Um die Komponente wiederzuverwenden können die oben genannten Variablen an die Komponente übergeben werden.
+Um die Komponente wiederzuverwenden können die oben genannten Variablen in einer `.ts` an die Komponente übergeben werden.
 Beispiel:
 
 ```typescript
@@ -32,6 +32,12 @@ ngOnInit(): void {
 
     this.question.push(personalQuestionFood);
 }
+```
+
+In der `.html` wird an entsprechender Stelle die Komponente eingefügt.
+
+```html
+<app-personalization-question [personalQuestions]="question"></app-personalization-question>
 ```
 
 ## Hinweise
