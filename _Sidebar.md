@@ -13,7 +13,7 @@
 
 ## Design
 
-* [_Home (Design)_](https://github.com/hs-duesseldorf/klimabox-story/wiki/Home-(Design))
+* [Home (Design)](https://github.com/hs-duesseldorf/klimabox-story/wiki/Home-(Design))
 * [Bildassets erstellen](https://github.com/hs-duesseldorf/klimabox-story/wiki/Bildassets-erstellen)
 * [Sound](https://github.com/hs-duesseldorf/klimabox-story/wiki/Sound)
 * [Typografie & Farben](https://github.com/hs-duesseldorf/klimabox-story/wiki/Typografie-&-Farben)
