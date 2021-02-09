@@ -21,7 +21,7 @@ In die Funktion `this.scroll();` kommt die logik rein
 ```typescript
 gsap.to(clue, {
         scrollTrigger: {
-          trigger: hl,
+          trigger: "hl",
           start: "1200px",
           end: "+=300",
           scrub: true,
