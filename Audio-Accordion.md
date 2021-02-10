@@ -1,5 +1,7 @@
 ### Aufbau
 
+![](images/audio_accordion.gif)
+
 Das Audio Accordion beinhaltet eine Liste von Audio-Playern.
 
 Jedes Element beinhaltet
