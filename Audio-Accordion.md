@@ -15,6 +15,6 @@ Jedes Element beinhaltet
 
 ### Styling
 
-Das gesamte Accordion und alle seine Elemente sind mit flexbox aufgebau, sodass kein JS für das dynamische Verrößern und Verkleinern anhand der Bildschirmgröße notwendig ist.
+Das gesamte Accordion und alle seine Elemente sind mit flexbox aufgebau, sodass kein JS für das dynamische Verrößern und Verkleinern anhand der Bildschirmgröße notwendig ist:
 
-[Informationen zu Flexbox](https://www.thedroidsonroids.com/blog/apps-made-with-flutter)
+[Guide für Flexbox...](https://css-tricks.com/snippets/css/a-guide-to-flexbox/)
