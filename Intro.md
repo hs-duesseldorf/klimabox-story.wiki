@@ -19,15 +19,15 @@ In die Funktion `this.scroll();` kommt die logik rein
 
 ## Benutzung
 ```typescript
-gsap.to(clue, {
-        scrollTrigger: {
-          trigger: "hl",
-          start: "1200px",
-          end: "+=300",
-          scrub: true,
-          //markers: true
+gsap.to("#clue", { //"#clue" ist das Element, welches animiert werden sollen
+        scrollTrigger: { // einleiten des Scrolltriggers
+          trigger: ".hl", // welches Element die Animation auslösen soll
+          start: "1200px", // an welchen Punkt die Animation startet
+          end: "+=300", // wie lange die Animation geht
+          scrub: true, // dient dazu, dass beim zurückscrollen die Animation rückwärts spielt
+          //markers: true //lässt Marker anzeigen, welche die Start und Endpunkte visualisieren
         },
-        opacity: 0
+        opacity: 0 // Animationsveränderungen. Hier wird zum Beispiel die Deckkraft auf 0 gesetzt
 });
 ```
 
