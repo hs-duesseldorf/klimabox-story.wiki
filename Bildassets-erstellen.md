@@ -71,6 +71,6 @@ Auswahlmöglichkeit | table | * | 50% von Crop | ja | 5 KB | 20 KB | Bild kann S
 Blogbeitragsbild | none | 1000 x 600 | 500 x 300 | nein | < 10 KB | 15 KB | 
 Interview-Portrait | testimonial | 700 x 600 | 350 x 300 | nein | 15 KB | 30 KB | Portraitfotos von Personen nicht zu stark verfremden, im Zweifelsfall auch bis zu 16-20 Farben verwenden
 Statistik-Balken | stats | 1020 x 80 | 510 x 40 | nein | < 2 KB | 5 KB | Bild darf nicht zu hell sein, weiße Schrift davor!
-Vollbild-Hintergrund | * | 1920 x 1080 | 960 x 540 | nein | 25 KB | 60 KB | 
+Vollbild-Hintergrund | * | 1920 x 1080 | 960 x 540 | nein | 40 KB | 120 KB | 
 
 _*_ = kann verschiedene Werte annehmen
