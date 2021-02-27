@@ -11,6 +11,7 @@
 * [Mass Visualization](https://github.com/hs-duesseldorf/klimabox-story/wiki/Mass-Visualization)
 * [Intro](https://github.com/hs-duesseldorf/klimabox-story/wiki/Intro)
 * [Audio Accordion](https://github.com/hs-duesseldorf/klimabox-story/wiki/Audio-Accordion)
+* [Chapter Indicator](https://github.com/hs-duesseldorf/klimabox-story/wiki/Chapter-Indicator)
 
 ## Design
 
