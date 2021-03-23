@@ -12,6 +12,7 @@
 * [Intro](https://github.com/hs-duesseldorf/klimabox-story/wiki/Intro)
 * [Audio Accordion](https://github.com/hs-duesseldorf/klimabox-story/wiki/Audio-Accordion)
 * [Chapter Indicator](https://github.com/hs-duesseldorf/klimabox-story/wiki/Chapter-Indicator)
+* [Audio Service](https://github.com/hs-duesseldorf/klimabox-story/wiki/Audio-Service)
 
 ## Design
 
