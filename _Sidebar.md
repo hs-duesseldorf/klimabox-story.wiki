@@ -15,6 +15,7 @@
 * [Chapter Indicator](https://github.com/hs-duesseldorf/klimabox-story/wiki/Chapter-Indicator)
 * [Audio Service](https://github.com/hs-duesseldorf/klimabox-story/wiki/Audio-Service)
 * [Quiz](https://github.com/hs-duesseldorf/klimabox-story/wiki/Quiz)
+* [Article Recommendation](https://github.com/hs-duesseldorf/klimabox-story/wiki/Article-Recommendation-Component)
 
 ## Design
 
