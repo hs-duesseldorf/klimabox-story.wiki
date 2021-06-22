@@ -1,3 +1,5 @@
+![Screenshot vom Kanban-Board in Microsoft Teams](https://user-images.githubusercontent.com/62099577/122903659-e99a1b00-d34f-11eb-9279-2517a0c6ae3c.png)
+
 ## Recherche 
 In diesem Reiter liegen Themenideen, die man noch recherchieren möchte/ grade recherchiert 
 
