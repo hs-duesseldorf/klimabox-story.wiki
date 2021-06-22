@@ -23,3 +23,8 @@
 * [Bildassets erstellen](https://github.com/hs-duesseldorf/klimabox-story/wiki/Bildassets-erstellen)
 * [Sound](https://github.com/hs-duesseldorf/klimabox-story/wiki/Sound)
 * [Typografie & Farben](https://github.com/hs-duesseldorf/klimabox-story/wiki/Typografie-&-Farben)
+
+## Redaktion
+
+* [Home (Redaktion)]()
+* [Redaktionsleitfaden](https://github.com/hs-duesseldorf/klimabox-story/wiki/Redaktionsleitfaden)
