@@ -4,7 +4,7 @@ Man nehme:
 * ein Thema aus den Untiefen der eigenen Hirnlappen _oder_
 * eine nicht vergebene Idee aus der Liste im Kanban-Board (siehe unten)
 
-und weise sich dem entsprechenden Thema im Kanban-Board zu, um es für sich zu reservieren. Danach kann mit der Recherche und dem Verfassen des Artikels begonnen werden. Hierbei hilft der Redaktionsleitfaden.
+und weise sich dem entsprechenden Thema im Kanban-Board zu, um es für sich zu reservieren. Danach kann mit der Recherche und dem Verfassen des Artikels begonnen werden. Hierbei hilft der [Redaktionsleitfaden](https://github.com/hs-duesseldorf/klimabox-story/wiki/Redaktionsleitfaden).
 
 Ist der Artikel fertig, wird er in den Ordner Review 1 verschoben, ebenso die Karte im Kanban-Board. Außerdem entfernt man sich selbst von der Karte.
 
