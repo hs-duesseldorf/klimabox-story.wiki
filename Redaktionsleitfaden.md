@@ -24,10 +24,10 @@ Substantivierung von Verben sollte vermieden werden, um den "Tun-Aspekt" der Bei
 
  
 
-## Genergerechte Sprache
+## Gendergerechte Sprache
 
 Wir gendern unsere Beiträge durch einen Doppelpunkt zwischen dem Maskulinum und dem Femininum 
 
 Bsp: Leser:innen, Nutzer:innen, Aktivist:innen etc.
 
-Wo möglich können Begriffe verwendet werden, die nicht geschlechtsspezifisch sind, z. B. Studierende statt Student:innen, Mitarbeitende statt Mitarbeiter:innen.
+Wo möglich können Begriffe verwendet werden, die nicht geschlechtsspezifisch sind, z. B. Studierende statt Student:innen, Mitarbeitende statt Mitarbeiter:innen. Ein gutes Nachschlagewerk hierfür ist [geschicktgendern.de](https://geschicktgendern.de/).
