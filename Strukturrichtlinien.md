@@ -1,66 +1,47 @@
 # Artikel 
 
-* Aufbau: 
+## Aufbau: 
 
-** Titel 
+* Titel 
+* Titelbild 
+* Datum, Autor, Lesezeit 
+* Einleitung 
+* Beitragsinhalt in Absatzform 
+* Abschließender Absatz (Fazit) 
+* Quellenangabe sofern nötig (z.B. nicht bei lizenzfreien Bildern) 
 
-Titelbild 
+## Vorgaben: 
 
-Datum, Autor, Lesezeit 
-
-Einleitung 
-
-Beitragsinhalt in Absatzform 
-
-Abschließender Absatz (Fazit) 
-
-Quellenangabe sofern nötig (z.B. nicht bei lizenzfreien Bildern) 
-
-Vorgaben: 
-
-Lesezeit von max. 10 – 15 Minuten 
-
-Min. 4 Bilder pro Beitrag 
-
-Formulierungen und Formatierung gemäß Redaktionsleitfaden und Styleguide 
+* Lesezeit von max. 10 – 15 Minuten 
+* Min. 4 Bilder pro Beitrag 
+* Formulierungen und Formatierung gemäß Redaktionsleitfaden und Styleguide 
 
  
 
- 
+# Leitfaden 
 
-Leitfaden 
+## Aufbau: 
 
-Aufbau: 
+* Titel (sollte das Wort "Leitfaden" beinhalten) 
+* Titelbild 
+* Datum, Autor, Lesezeit 
+* Einleitung 
+* Beitragsinhalt in Absatzform 
+* Beispiele und Aufzählungen in Listenform 
+* Abschließender Absatz (Fazit) 
+* Quellenangabe sofern nötig (z.B. nicht bei lizenzfreien Bildern) 
 
-Titel (sollte das Wort "Leitfaden" beinhalten) 
+## Vorgaben: 
 
-Titelbild 
+* Lesezeit von max. 5 – 10 Minuten 
+* Min. 2 Bilder pro Beitrag 
+* Formulierungen und Formatierung gemäß Redaktionsleitfaden und Styleguide 
 
-Datum, Autor, Lesezeit 
 
-Einleitung 
 
-Beitragsinhalt in Absatzform 
+# Ratgeber 
 
-Beispiele und Aufzählungen in Listenform 
-
-Abschließender Absatz (Fazit) 
-
-Quellenangabe sofern nötig (z.B. nicht bei lizenzfreien Bildern) 
-
-Vorgaben: 
-
-Lesezeit von max. 5 – 10 Minuten 
-
-Min. 2 Bilder pro Beitrag 
-
-Formulierungen und Formatierung gemäß Redaktionsleitfaden und Styleguide 
-
- 
-
-Ratgeber 
-
-Aufbau: 
+## Aufbau: 
 
 Titel 
 
