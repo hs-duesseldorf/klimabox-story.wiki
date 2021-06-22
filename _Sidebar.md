@@ -26,5 +26,5 @@
 
 ## Redaktion
 
-* [Home (Redaktion)]()
+* [Home (Redaktion)](https://github.com/hs-duesseldorf/klimabox-story/wiki/Home-(Redaktion))
 * [Redaktionsleitfaden](https://github.com/hs-duesseldorf/klimabox-story/wiki/Redaktionsleitfaden)
