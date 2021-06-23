@@ -9,29 +9,11 @@ Falls Nachholbedarf herrscht:
 * [JavaScript](https://learnxinyminutes.com/docs/javascript/)
 * [TypeScript](https://learnxinyminutes.com/docs/typescript/)
 
-Als Grundlegendes Framework für die Story, wird [Angular](https://v11.angular.io/docs) (_Aktuell Ver. 11.0.5_) verwendet. Alle Beteiligten welche noch **keine Erfahrung** mit Angular haben, sollen zur Vorbereitung das [Tutorial](https://angular.io/tutorial) selbstständig durcharbeiten.
+Als grundlegendes Framework für die Story, wird [React](https://reactjs.org/) verwendet. Alle Beteiligten, welche noch **keine Erfahrung** mit React haben, sollen zur Vorbereitung das [Tutorial](https://reactjs.org/tutorial/tutorial.html) selbstständig durcharbeiten.
 
-## Verwendete Libraries
 
-* [Bootstrap](https://getbootstrap.com/docs/5.0/getting-started/introduction/) (_Layout, Styling, etc._)
-* [GSAP](https://greensock.com/docs/) (_Parallax Scrolling_)
+## Setup
 
-## GitHub Pages Preview
+Der Package Manager [Yarn](https://yarnpkg.com/) muss auf dem System installiert sein.
 
-Eine Preview der Story ist unter https://hs-duesseldorf.github.io/klimabox-story/ erreichbar. Um den aktuellen Entwicklungsstand über die Preview zur Verfügung zu stellen, ist wie folgt vorzugehen:
-
-1. Installation der GitHub Pages CLI
-```
-npm install -g angular-cli-ghpages
-```
-
-2. Ausführen eines builds
-```
-ng build --prod --base-href "https://hs-duesseldorf.github.io/klimabox-story/"
-```
-
-3. Upload des Builds auf den gh-pages Branch
-```
-ngh --dir dist/klimabox-story
-```
-
+Klone die Repository und installiere die Abhängigkeiten (`yarn`). Anschließend kann eine Entwicklungsinstanz mit dem Befehl `yarn start` gestartet und unter `http://localhost:3000` aufgerufen werden. Der Build-Prozess wird mit `yarn build` gestartet.
