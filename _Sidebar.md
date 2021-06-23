@@ -3,6 +3,7 @@
 ## Entwicklung
 
 * [Home (Entwicklung)](https://github.com/hs-duesseldorf/klimabox-story/wiki)
+* [Architektur](https://github.com/hs-duesseldorf/klimabox-story/wiki/Architektur)
 * [Landing Page](https://github.com/hs-duesseldorf/klimabox-story/wiki/Landing-Page-Komponente)
 * [Article](https://github.com/hs-duesseldorf/klimabox-story/wiki/Article)
 * [Chart](https://github.com/hs-duesseldorf/klimabox-story/wiki/Chart)
