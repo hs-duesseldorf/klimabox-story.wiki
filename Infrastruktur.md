@@ -1,4 +1,4 @@
-In diesem Dokument erläutern wir die Gesamtstruktur des Projekts *Klimabox*. Dabei soll nicht nur die Single Page Application, dessen Code sich in dieser Repository befindet, sondern auch alle anderen für die Anwendung notwendigen Dienste betrachtet werden.
+In diesem Dokument erläutern wir die Infrastruktur aller Komponenten des Projekts *Klimabox*. Dabei soll nicht nur die Single Page Application, dessen Code sich in dieser Repository befindet, sondern auch alle anderen für die Anwendung notwendigen Dienste betrachtet werden.
 
 Bei der Gestaltung des Systems haben wir uns für eine Microservice-ähnliche Struktur entschieden. Dabei dient die Single Page Application in dieser Repository als zentrale Schnittstelle zwischen *Klimabox* und Benutzer. Alle anderen Dienste sollen modular an diese Anwendung andocken. Diese Architektur bietet einige Vorteile für der Entwicklung:
 
